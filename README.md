@@ -116,7 +116,7 @@ The project uses HR-related dimension and fact tables, including:
 
 ### Page 3 – Compensation Analytics
 
-![Compensation Analytics](Outputs/page_3.png)
+![Compensation Analytics](Outputs/Page_3.png)
 
 ### Page 4 – Performance & Promotion Analytics
 
