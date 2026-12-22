@@ -112,8 +112,8 @@ The project uses HR-related dimension and fact tables, including:
 ### Page 2 – Attrition & Retention
 ![Attrition & Retention](Outputs/page_2.png)
 
-### Page 3 – Compensation & Salary Analytics
-![Compensation & Salary Analytics](Outputs/page_3.png)
+### Page 3 – Compensation Analytics
+![Compensation Analytics](Outputs/page_3.png)
 
 ### Page 4 – Performance & Promotion Analytics
 ![Performance & Promotion Analytics](Outputs/page_4.png)
