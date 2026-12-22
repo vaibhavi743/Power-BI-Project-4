@@ -107,19 +107,40 @@ The project uses HR-related dimension and fact tables, including:
 ## Dashboard Preview
 
 ### Page 1 – Workforce Overview
+
 ![Workforce Overview](Outputs/page_1.png)
 
 ### Page 2 – Attrition & Retention
+
 ![Attrition & Retention](Outputs/page_2.png)
 
 ### Page 3 – Compensation Analytics
+
 ![Compensation Analytics](Outputs/page_3.png)
 
 ### Page 4 – Performance & Promotion Analytics
+
 ![Performance & Promotion Analytics](Outputs/page_4.png)
 
 ### Page 5 – Executive Summary 
+
 ![Executive Summary ](Outputs/page_5.png)
+
+This dashboard page provides insights into employee compensation and salary distribution across different departments, job levels, and locations.
+
+### Key Analysis
+- Employee Compensation Analysis
+- Department-wise Salary Distribution
+- Job Level-wise Compensation Analysis
+- Compensation Trends
+- Salary Comparison Across Departments
+
+### Key Features
+- Interactive KPI cards
+- Department-wise compensation analysis
+- Job level comparison
+- Dynamic filters and slicers
+- Interactive data visualizations
 
 ## Author
 
