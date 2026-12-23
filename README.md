@@ -102,6 +102,10 @@ The project uses HR-related dimension and fact tables, including:
 -   The Attrition & Retention page compares attrition across
     departments, gender, and locations and displays an attrition trend.
 
+## Explanation Video :
+
+https://drive.google.com/file/d/1ZaHMdXY_nubYq2lXBLnJ98NvezweX64W/view?usp=drive_link
+
 ## Project Files
 
 ## Dashboard Preview
